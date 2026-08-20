@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Still Afloat is a mental health awareness website with private journaling, grounding tools, safer coping activities, and practical support." />
+  <title>Still Afloat | Get Help</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app-page support-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="desktop-shell">
+    <div class="browser-window">
+      <div class="browser-chrome">
+
+        <div class="browser-titlebar">
+          <div class="browser-title"><span class="browser-title-icon">≋</span><span>Still Afloat</span></div>
+          <div class="window-controls" aria-label="Decorative window controls">
+            <button type="button" aria-label="Minimize (decorative only)">—</button>
+            <button type="button" aria-label="Maximize (decorative only)">□</button>
+            <button type="button" aria-label="Close (decorative only)">×</button>
+          </div>
+        </div>
+        <div class="browser-toolbar">
+          <div class="browser-nav-icons" aria-label="Decorative browser navigation">
+            <button type="button" aria-label="Back (decorative only)">←</button>
+            <button type="button" aria-label="Forward (decorative only)">→</button>
+            <button type="button" aria-label="Refresh (decorative only)">↻</button>
+          </div>
+          <div class="address-bar"><span class="address-icon">◌</span><span>Still Afloat / Get Help</span></div>
+          <div class="browser-mini-icons" aria-label="Decorative browser shortcuts">
+            <button type="button" aria-label="Home (decorative only)">⌂</button>
+            <button type="button" aria-label="Favorites (decorative only)">☆</button>
+            <button type="button" aria-label="Settings (decorative only)">⚙</button>
+          </div>
+        </div>
+      </div>
+      <div class="browser-page">
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Still Afloat home">
+        <span class="brand-mark" aria-hidden="true">𓆝.°•</span>
+        <span>Still Afloat</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+        <span class="sr-only">Open menu</span>
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="check-in.html">Check Yourself</a>
+        <a href="journal.html">Get It Out</a>
+        <a href="calm.html">Breathe</a>
+        <a href="activities.html">Do Something</a>
+        <a href="support.html" aria-current="page" class="current-page">Get Help</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <div class="tide-ticker" aria-hidden="true">
+    <div class="tide-ticker-track">
+      STILL AFLOAT &nbsp;✦&nbsp; BREATHE &nbsp;≋&nbsp; WRITE IT DOWN &nbsp;✦&nbsp; DO ONE SMALL THING &nbsp;≋&nbsp; ASK FOR HELP &nbsp;✦&nbsp; KEEP GOING &nbsp;≋&nbsp;
+      STILL AFLOAT &nbsp;✦&nbsp; BREATHE &nbsp;≋&nbsp; WRITE IT DOWN &nbsp;✦&nbsp; DO ONE SMALL THING &nbsp;≋&nbsp; ASK FOR HELP &nbsp;✦&nbsp; KEEP GOING
+    </div>
+  </div>
+
+  <main id="main-content">
+<section class="section soft-section" id="reminders">
+<div class="container">
+<div class="section-heading reveal">
+<p class="eyebrow">Future you will probably need this</p>
+<h2>Write something you'll actually believe when things get hard.</h2>
+<p>Skip the inspirational-poster nonsense. Write something true enough that future-you might actually listen.</p>
+</div>
+<div class="reminder-layout">
+<form class="panel compact-form reveal" id="reminderForm">
+<label>
+              New reminder
+              <textarea id="reminderInput" maxlength="180" placeholder="Example: I do not have to make any major decision tonight." rows="4"></textarea>
+</label>
+<button class="button primary full" type="submit">Save reminder</button>
+</form>
+<div class="reminder-grid reveal" id="reminderGrid"></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="safety-plan">
+<div class="container">
+<div class="section-heading reveal">
+<p class="eyebrow">When things get really bad</p>
+<h2>Don't wait for a crisis to invent the plan.</h2>
+<p>When your brain is overwhelmed, good decisions get harder. Make the plan now, while you have some distance. This is a private planning tool, not medical treatment.</p>
+</div>
+<form class="panel safety-form reveal" id="safetyForm">
+<div class="form-row two-fields">
+<label>
+              How I know I'm getting worse
+              <textarea id="warningSigns" placeholder="Thoughts, feelings, situations, or body sensations I notice..." rows="4"></textarea>
+</label>
+<label>
+              Things I can safely do on my own
+              <textarea id="selfCoping" placeholder="Walk, shower, music, hold ice wrapped in cloth, breathe, play a game..." rows="4"></textarea>
+</label>
+</div>
+<div class="form-row two-fields">
+<label>
+              Places and people that get me out of my head
+              <textarea id="safePeoplePlaces" placeholder="Friend, café, library, family room, public place..." rows="4"></textarea>
+</label>
+<label>
+              People I can actually call
+              <textarea id="helpContacts" placeholder="Names and contact details of trusted people..." rows="4"></textarea>
+</label>
+</div>
+<div class="form-row two-fields">
+<label>
+              How I can make my environment safer
+              <textarea id="saferEnvironment" placeholder="Move away from unsafe objects, stay near someone, go to a shared room..." rows="4"></textarea>
+</label>
+<label>
+              What makes today worth sticking around for
+              <textarea id="reasons" placeholder="A person, pet, future plan, song, meal, game, or anything else..." rows="4"></textarea>
+</label>
+</div>
+<div aria-live="polite" class="save-status" id="safetyStatus"></div>
+<button class="button primary" type="submit">Save safety plan</button>
+</form>
+</div>
+</section>
+
+<section class="section support-section" id="support">
+<div class="container support-grid">
+<div class="support-copy reveal">
+<p class="eyebrow">Get a real human involved</p>
+<h2>A website can't sit beside you. A person can.</h2>
+<p>
+            Still Afloat can help you get through a difficult moment, but it cannot provide emergency care or replace a counselor, therapist, doctor, or trusted person.
+          </p>
+<div class="urgent-box">
+<strong>Are you in immediate danger or unable to keep yourself safe?</strong>
+<p>Move away from anything you could use to hurt yourself. Go somewhere another person is present and contact local emergency services or someone you trust now.</p>
+</div>
+</div>
+<div class="panel trusted-contact reveal">
+<p class="small-label">My trusted contact</p>
+<h3>Make the call easier before you need it</h3>
+<label>
+            Name
+            <input id="contactName" placeholder="Someone safe to contact" type="text"/>
+</label>
+<label>
+            Phone number
+            <input id="contactPhone" placeholder="Phone number" type="tel"/>
+</label>
+<div class="button-pair">
+<button class="button secondary" id="saveContact" type="button">Save contact</button>
+<a aria-disabled="true" class="button primary disabled" href="#" id="callContact">Call now</a>
+</div>
+<p class="microcopy">In an emergency, use the emergency number for your current country or go to the nearest emergency department.</p>
+</div>
+</div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark">𓆝.°•</span><span>Still Afloat</span></a>
+        <h1><p>For bad days, loud thoughts, and moments when you need somewhere else to put your brain.</p></h1>
+      </div>
+      <div>
+        <strong>Important notice</strong>
+        <h1><p>Still Afloat provides educational and supportive tools. It does not diagnose or treat mental-health conditions and does not replace professional or emergency care.</p></h1>
+      </div>
+    </div>
+  </footer>
+
+      </div>
+      <div class="browser-statusbar" aria-hidden="true"><span>𓆝.°•</span><span>Still Afloat</span><span>◌</span></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
